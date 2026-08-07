@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Agent Workflow Orchestrator",
+  "description": "Unified dashboard for orchestrating multi-agent LLM workflows with tool creation, loop controls, and graphical flow testing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
